@@ -11,4 +11,7 @@ base/migrations/0003_user_avatar.py
 
 #vscode 
 .vscode/
-
+__pycache__/
+*.pyc
+myenv/
+db.sqlite3
